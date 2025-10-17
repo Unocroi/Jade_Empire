@@ -257,9 +257,9 @@ B Cancelar</string>
 <string id="257">Prata</string>
 <string id="270">Nome:</string>
 <string id="276">Pugilista &lt;CUSTOM0&gt;</string>
-<string id="284">MAi</string>
+<string id="284">Mai</string>
 <string id="348">Vamos ver a Ai Ling para resolvemos isto.</string>
-<string id="359">Encontre Doutor An</string>
+<string id="359">Encontre Doutora An</string>
 <string id="364">Localizar e matar o filho da mãe Carter</string>
 <string id="453">[Daqui é óbvio que, se voltar a fechar a barragem, as ruínas inundarão rapidamente e já não será possível chegar ao antigo Porto de Tien.]</string>
 <string id="512">Menina</string>
@@ -473,7 +473,8 @@ B Cancelar</string>
 <string id="3415">Senhor Wong... você é um imbecil.</string>
 <string id="3446">Eu gostaria de ter mais uma dúzia de lutadores que pudessem subir na hierarquia com seu entusiasmo!</string>
 <string id="3470">Raposa de Seda</string>
-<string id="3482">Dawn Star</string>
+<string id="3482">Aurora Estelar
+</string>
 <string id="3559">Este lugar... tem espíritos. O Guardião pode ouvi-los, e eu também, mas há algo mais... como o som do oceano. Vozes.</string>
 <string id="3592">Todos acabam se acostumando com os pratos do Sr. Teh. Eles são muito... complexos.</string>
 <string id="3601"></string>
@@ -563,7 +564,7 @@ Pressione OK para selecionar este esquema</string>
 <string id="9474">Bem, você o executou, então acho que ganhou os honorários do carrasco. Aqui está.</string>
 <string id="9513">Ouvi dizer que alguém cuidou dos piratas. Bom. Nunca gostei de sua espécie.</string>
 <string id="9788">Assassino de lótus</string>
-<string id="10075">No Covil pirata, você encontrou Yifong, que viu pela última vez saindo do Porto de Tien. Ela e vários outros estão presos em uma gaiola de escravos. A porta da jaula é frágil e os escravos que estão lá dentro imploraram para que você os libertasse. Yifong também lhe disse que os piratas levaram sua filha Fuyao. Ela pediu que você encontrasse e resgatasse a menina.</string>
+<string id="10075">No Covil Pirata, você encontrou Yifong, que viu pela última vez saindo do Porto de Tien. Ela e vários outros estão presos em uma gaiola de escravos. A porta da jaula é frágil e os escravos que estão lá dentro imploraram para que você os libertasse. Yifong também lhe disse que os piratas levaram sua filha Fuyao. Ela pediu que você encontrasse e resgatasse a menina.</string>
 <string id="4002">Já que você me contou o plano da Serpente, vou lhe ensinar uma técnica mais avançada. O segredo é o equilíbrio e a forma. Seu movimento deve ser rápido, mas preciso.</string>
 <string id="4636">O fantasma do Sr. Ren jaz pacificamente e não se levantará novamente.</string>
 <string id="4637">Eu sou &lt;FullName&gt;, e você está prestes a ser humilhado.</string>
@@ -587,16 +588,16 @@ Pressione OK para selecionar este esquema</string>
 <string id="7762">Não, não, NÃO! Bem, sim, mas não assim!</string>
 <string id="7771">Oh, eles vão. É um papel praticamente adequado para alguém de sua... estatura. Ele virá até você tão facilmente quanto aromas agradáveis em um vento de primavera.</string>
 <string id="7791">Parece positivo até agora. Onde está o problema?</string>
-<string id="7799">This is the most ridiculous problem I've ever heard. Why should I care?</string>
-<string id="7812">I wouldn't have time to listen to your problem, stammering fool.</string>
-<string id="7833">Excuse me! You're in my way, and I'm trying to keep an eye out for our replacement actor.</string>
-<string id="7834">The play that's about to go on here, obviously. Why do you think I'm dressed like this? For fun?</string>
-<string id="7841">No, no, no, no, NO! This is all wrong. They sent you with the old script. Bloody actor's guild is staffing itself with water buffaloes, I tell you! Here, have it back.</string>
-<string id="7860">Get out of my sight! I have to find the real replacement!</string>
+<string id="7799">Este é o problema mais ridículo que já ouvi. Por que eu deveria me importar?</string>
+<string id="7812">Eu não teria tempo para ouvir seu problema, idiota gaguejante.</string>
+<string id="7833">Com licença! Você está no meu caminho e estou tentando ficar de olho no nosso ator substituto.</string>
+<string id="7834">A peça que está prestes a acontecer aqui, obviamente. Por que você acha que estou vestida assim? Por diversão?</string>
+<string id="7841">Não, não, não, não, NÃO! Isso está tudo errado. Eles enviaram você com o roteiro antigo. A maldita guilda de atores está contratando pessoas incompetentes, eu lhe digo! Aqui, pegue de volta.</string>
+<string id="7860">Saia da minha frente! Preciso encontrar o substituto certo!</string>
 <string id="8432">Arma</string>
-<string id="9491">What's the matter, farm girl, never seen a real working woman?</string>
-<string id="10077">Free the slaves</string>
-<string id="11260">You showed great compassion to that poor man. I am glad to see you can be merciful as well as strong.</string>
+<string id="9491">O que foi, camponesa, nunca viu uma mulher que trabalha de verdade?</string>
+<string id="10077">Liberte os escravos</string>
+<string id="11260">Você demonstrou grande compaixão por aquele pobre homem. Fico feliz em ver que você pode ser misericordioso e forte ao mesmo tempo.</string>
 <string id="4000">Acho que voltarei ao Próspero Oriente e continuarei meus estudos. Mas, primeiro, jurei ensinar os segredos de meu estilo a qualquer um que me superasse. Deixe-me instruí-lo.</string>
 <string id="4191">&lt;CUSTOM0&gt;, &lt;CUSTOM1&gt;</string>
 <string id="4644">Açougueiro</string>
@@ -607,9 +608,9 @@ Pressione OK para selecionar este esquema</string>
 <string id="5128">Você...você não está morto!</string>
 <string id="5159">Fale-me sobre seu trabalho.</string>
 <string id="5192">Quem é você?</string>
-<string id="5204">The only way to find out would be to spend an eternity of evenings with me, wouldn't it?</string>
-<string id="5207">Damn! You have anticipated my most delicious comparison! Such fire! Shall we dance some more, frisky one?</string>
-<string id="5233">No, I'm fully versed in the 68 positions of the flowering lotus, any of which I'd be happy to show you once you're done with your silly questions.</string>
+<string id="5204">A única maneira de descobrir seria passar uma eternidade de noites comigo, não é mesmo?</string>
+<string id="5207">Droga! Você antecipou minha comparação mais gostosa! Que ousadia! Vamos dançar mais um pouco, pé de valsa?</string>
+<string id="5233">Não, sou totalmente versado nas 68 posições do lótus florido, qualquer uma das quais terei prazer em mostrar assim que terminar suas perguntas tolas.</string>
 <string id="5242">What were you doing?</string>
 <string id="5316">Thank you! Whatever I can give you in reward, I will. Please, hurry!</string>
 <string id="5318">Please! I will give you whatever I can, just please help my daughter!</string>
@@ -624,7 +625,7 @@ Pressione OK para selecionar este esquema</string>
 <string id="7810">A writer? There's no way you could afford my assistance. Stand aside.</string>
 <string id="7816">I can't believe that performance! Disgraceful! Had you followed the original script, it would have been a masterpiece, but you mangled it!</string>
 <string id="7838">And let me just say, your costume makes everything look very... ah... authentic. Yes, yes, well, good job!</string>
-<string id="7877">A replacement actor? For what?</string>
+<string id="7877">Um ator reserva? Pra quê?</string>
 <string id="7919">Next time, I expect my name higher on the play bill.</string>
 <string id="8662">Ah, my good friend! What a pleasant surprise to see you here in the glory that is the Imperial City!</string>
 <string id="9472">You... uh... you did a good job with Ing. I'll let you know if any more executions come up.</string>
@@ -649,7 +650,7 @@ Pressione OK para selecionar este esquema</string>
 <string id="7494">I don't know. I was here, on the far side of the gate, and the gate itself is locked. Only the Lotus Assassins themselves are allowed into the ruins.</string>
 <string id="7819">I know my own work, and I'd have let that performance, er... slide had you flubbed only *one* of the important lines, but that was terrible.</string>
 <string id="7822">Here, I promised you this, and you should... er, have it! Yes, that's it. Enjoy, and thank you so much!</string>
-<string id="7897">Sorry to bother you.</string>
+<string id="7897">Desculpe te incomodar.</string>
 <string id="7920">It was barely worth my time.</string>
 <string id="7926">Our informant was correct. Gather the others; these traitors will be *lucky* if they live to see the Wall.</string>
 <string id="9489">Sorry, stranger. I stick to my regular customers.</string>
@@ -682,11 +683,11 @@ Intuition +10
 Legends of the fabled Jade Tongue, also known as "the tongue of the gods," say that anyone lucky enough to possess it can control the minds of others. While the Jade Tongue might not grant total mental dominance, its subtle power lends weight to its owner's words, making an audience far more likely to agree or obey.</string>
 <string id="6285">This was once the sword of Wen Hu the Reckless. The Shining Death is stunningly well balanced and very easy to wield.</string>
 <string id="6287">Quest</string>
-<string id="6609">Find Doctor An's equipment.</string>
+<string id="6609">Ache os equipamentos da Doutora An.</string>
 <string id="6612">Divide the cure into the right proportions.</string>
 <string id="6621">Switch Opponent</string>
 <string id="7424">Long Claw</string>
-<string id="7484">Lost Spirit</string>
+<string id="7484">Espírito Perdido</string>
 <string id="7759">I am Incisive Chorus the Playwright. I'm sure you've heard of me, and if not, you have... er, now, I suppose.</string>
 <string id="7770">That will be a bit tricky I'll admit. Certainly breaking with tradition, but if you tell them you're already in makeup, they'll... er, gloss things over. It'll be fine, I'm sure.</string>
 <string id="7849">Just get at least half the lines correct and the crowd will figure out what's happening. Any less than that and it becomes one of those obscure plays no one likes.</string>
@@ -716,9 +717,9 @@ Legends of the fabled Jade Tongue, also known as "the tongue of the gods," say t
 <string id="6315">Jade</string>
 <string id="7404">Prisoner</string>
 <string id="7673">Viajar para %s?</string>
-<string id="7674">Show Interface Hints</string>
+<string id="7674">Mostrar Dicas</string>
 <string id="7786">I died before the gates to the underworld closed, but I couldn't let go of my daughter. I worried for her, and rightly so, but I think she will find peace now.</string>
-<string id="7787">What can I do to help?</string>
+<string id="7787">O que posso fazer para ajudar?</string>
 <string id="7804">Sounds interesting. I'll do it.</string>
 <string id="7809">I was looking for something more material.</string>
 <string id="7811">Why don't you just tell me what the problem is?</string>
@@ -752,8 +753,8 @@ Legends of the fabled Jade Tongue, also known as "the tongue of the gods," say t
 <string id="6176">ERROR: ELSE CANNOT BE FOLLOWED BY A NULL STATEMENT</string>
 <string id="6178">ERROR: WHILE CONDITION CANNOT BE FOLLOWED BY A NULL STATEMENT</string>
 <string id="6317">Buy Upgrade</string>
-<string id="6606">Rescue Doctor An</string>
-<string id="6607">According to Mai Ling, there are two ways to access the lower level. The room that was being prepared for you has a lever which will open a trap door designed to drop people below, and you could climb down from there. A safer route would be through the kitchen, where steps are hidden behind the oven. Once you are down there, search the caves for Doctor An.</string>
+<string id="6606">Resgate a Doutora An.</string>
+<string id="6607">De acordo com Mai Ling, há duas maneiras de acessar o nível inferior. A sala que estava sendo preparada para você tem uma alavanca que abrirá um alçapão projetado para deixar as pessoas lá embaixo, e você poderia descer por ali. Uma rota mais segura seria pela cozinha, onde há degraus escondidos atrás do forno. Quando estiver lá embaixo, procure nas cavernas pela Doutora An.</string>
 <string id="6623">Exit Style Training</string>
 <string id="7429">Assassino de Lótus</string>
 <string id="7792">Worried they're corrupting your "art," are you?</string>
@@ -786,12 +787,12 @@ Legends of the fabled Jade Tongue, also known as "the tongue of the gods," say t
 <string id="6179">ERROR: FOR STATEMENT CANNOT BE FOLLOWED BY A NULL STATEMENT</string>
 <string id="6374"></string>
 <string id="6616">You must find a way out of the caves and clear of the inn. Dr. An and Zheng seem convinced that there's a second exit farther on that should allow you to get away.</string>
-<string id="6617">After the defeat of The Master, you narrowly escaped the collapse of the caves under the cannibals' inn. A joyful Mai Ling met up with Doctor An and after learning that the serving girl she was a ghost you released her with your amulet. Doctor An has volunteered to join your cause and will be in Two Rivers should you ever need her services.</string>
+<string id="6617">Após a derrota do Mestre, você escapou por pouco do colapso das cavernas sob a pousada dos canibais. Uma alegre Mai Ling se encontrou com a doutora An e, depois de saber que a garota que a servia era um fantasma, você a libertou com seu amuleto. A Dra. An se ofereceu para se juntar à sua causa e estará em Two Rivers caso você precise dos serviços dela.</string>
 <string id="6622">Try Alternate Style</string>
 <string id="7472">Thug</string>
 <string id="7772">Here's a copy of the original script for your scene. Pivotal, I assure you. This copy reads properly, not like that edited pile of dung.</string>
 <string id="7780">Oh, goodness, I do hope that the... er, play goes as planned. Just... remember to breathe and push from the stomach up, yes?</string>
-<string id="7783">Defeat the Assassin</string>
+<string id="7783">Derrote o Assassino</string>
 <string id="7790">What could I possibly do to help you with a play?</string>
 <string id="7823">Oh, so much to do. So many, er... copies to make! Yes! Ha!</string>
 <string id="7828">Listen, ink stain, you will honor your commitments.</string>
@@ -841,11 +842,11 @@ Legends of the fabled Jade Tongue, also known as "the tongue of the gods," say t
 <string id="5542">Spirits</string>
 <string id="5611">In appreciation of your earlier service for me, I'll tell you everything I know. However, I'm afraid the news is not good.</string>
 <string id="6318">Cost to Purchase</string>
-<string id="6613">Doctor An's notes are confident that the liquid in the two flasks you found will cure The Hunger, but that improper dosage could be either ineffective or fatal. You have to find some means to divide the cure she has in half, but with these irregular bottles it won't be easy.</string>
+<string id="6613">As anotações do Dra. An estão confiantes de que o líquido nos dois frascos que você encontrou curará a Fome, mas que a dosagem inadequada pode ser ineficaz ou fatal. Você precisa encontrar algum meio de dividir a cura que ela tem pela metade, mas com esses frascos irregulares não será fácil.</string>
 <string id="7419">Innkeeper</string>
 <string id="7454">Girl</string>
 <string id="7485">Mister Ren's ghost has been put down and won't be causing any more trouble.</string>
-<string id="7710">Display hints the first time a particular menu screen is shown.</string>
+<string id="7710">Mostrar dicas da primeira vez que uma tela é mostrada.</string>
 <string id="7779">I am an iamb, I am! Er... was that it? Oh! Sorry. You startled me. You're back... have you changed your mind? You'll help me?</string>
 <string id="7797">Not to mention that certain factions frown on satire of the Empire.</string>
 <string id="7836">Well, why aren't you in costume? If you're going to be playing Lady Fourteen Flowers, you'll need your dress!</string>
@@ -876,7 +877,7 @@ Legends of the fabled Jade Tongue, also known as "the tongue of the gods," say t
 Drains Focus, +25% Damage Over Basic Long Sword Style
 
 Before his departure to the unknown, the Celestial Dragon crafted the first true warrior, Lu Fang. Though Lu Fang's fists were stronger and quicker than any blade, the Celestial Dragon forged the Dragon Sword to give the warrior a weapon worthy of his skill. Hard as dragon scales and sharp as a dragon's tooth, it is still one of the most formidable swords in the Empire.</string>
-<string id="6611">Mai Ling, the serving girl at the inn has asked you to rescue her sister, but Doctor An is suffering from The Hunger, and is slowly turning into a Cannibal herself. The equipment and notes you found suggest that it may be possible to cure her.</string>
+<string id="6611">Mai Ling, a garçonete da pousada, pediu que você resgatasse a irmã dela, mas a Dra. An está sofrendo de A Fome e, aos poucos, está se transformando em uma canibal. O equipamento e as anotações que você encontrou sugerem que talvez seja possível curá-la.</string>
 <string id="7464">Lord Yun</string>
 <string id="7489">Forest Shadow</string>
 <string id="7774">Now, good... no, you're about to perform so I shan't jinx it. Get to it!</string>
@@ -888,10 +889,10 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="7867">Our sponsor will be ecstatic that you worked his revisions in so effortlessly. It sounded a bit harsh, but I'm sure it will be fine.</string>
 <string id="7873">You guild actors are all the same. Never happy. Oh well, your loss.</string>
 <string id="7889">Why was the script changed?</string>
-<string id="7899">Not yet. I need a bit more time.</string>
+<string id="7899">Ainda não. Preciso de um pouco mais de tempo.</string>
 <string id="7903">You know, I'm not really an actor. We should rethink this.</string>
 <string id="7924">Imagine, condemning the Jade Empire at its heart. The fools.</string>
-<string id="9244">Blocked</string>
+<string id="9244">Bloqueado</string>
 <string id="9462">Everyone's real happy in the town, now. Even Mommy and Daddy.</string>
 <string id="11264">His power ran deep. He would have taken our organization even further down Gao the Greater's path had word of a new contestant not reached us.</string>
 <string id="3960">A menos que você precise de mim, ficarei aqui neste novo acampamento. Parece seguro o suficiente e pode servir como base para nós.</string>
@@ -919,7 +920,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="7405">Han's a sad little man. Don't put much stock in your victory.</string>
 <string id="7758">Well, you see, there's been a mix-up. No, an error. Oh, who am I kidding? Some.. bastard has changed my play.</string>
 <string id="7769">Of course, all roles are played by men, er, or at least women with the decency to pose as men playing women. It's... well... it can get complex sorting it all out.</string>
-<string id="7825">What do you mean?</string>
+<string id="7825">Como assim?</string>
 <string id="7839">Did they give you a copy of the script when they sent you over here?</string>
 <string id="7854">Okay, but hurry. The director will probably do something that would dishonor his family for generations if he's forced to wait much longer.</string>
 <string id="7869">I guess Incisive Chorus put you up to this, because I know I gave you the new script to study. Good for him.</string>
@@ -941,7 +942,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="5668">Mastery</string>
 <string id="6150">Hick I am drunk. Drunky drunk drunk. I LOVE YOU MAN!!!!</string>
 <string id="6608">Mai Ling has asked you to find and rescue her sister, Dr. An La. You have found her, but according to the doctor's fellow prisoner, they are both suffering from a disease called The Hunger which causes cravings for human flesh. Before you can rescue them, you'll have to find a cure.</string>
-<string id="6614">You've managed to find the right portions for Doctor An's cure. So long as her theories were correct, this should provide enough cure for both her and Farmer Zheng. After that, all that's left is the simple matter of escaping these cannibal-infested caves and meeting up with Mai Ling.</string>
+<string id="6614">Você conseguiu encontrar as porções certas para a cura da Dra. An. Desde que as teorias dela estejam corretas, isso deve fornecer cura suficiente para ela e para o fazendeiro Zheng. Depois disso, tudo o que resta é a simples questão de escapar dessas cavernas infestadas de canibais e se encontrar com Mai Ling.</string>
 <string id="6620">You were unable to rescue Dr. An from the caves below the inn. With the network of tunnels collapsed, there's virtually no chance she survived. After revealing that she had died and was only holding on to her sanity in hope of her sister's rescue, Mai Ling attacked you in a rage. She was defeated and hopefully has found some peace thanks to the amulet's powers.</string>
 <string id="7760">One of my productions has been touring the countryside and catching people's attention. We were asked to bring it into the city and perform here in the Golden Way.</string>
 <string id="7781">Now hurry to the pagoda overlooking this district! Just follow the road and look for the crowd. Oh... I'm so nervous!</string>
@@ -1011,7 +1012,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="7847">I'm sure your actor's guild told you that we have standard rates. We'll happily pay you the going rate for a lead, especially since this is short notice.</string>
 <string id="7851">It's nothing grave, just pre-show jitters making me snappish. If you see an actor or someone who looks out of place in here, send them my way, would you?</string>
 <string id="9475">Fun? Slaughtering a prisoner like that is fun? I understand killing a man for profit, but for pleasure? What kind of twisted... uh, sorry.</string>
-<string id="9481">Good. Hand it over.</string>
+<string id="9481">Bom. Passe pra cá.</string>
 <string id="9705">I know you haven't had much time for simple sparring. It is too bad; your fellow students benefit from your experience. A strong opponent is the best trainer.</string>
 <string id="11561">You can save your Jade Empire game at any time except during combat. To prevent you from losing your progress, the game also autosaves before you enter major fights.</string>
 <string id="11563">The World Map displays the entire scope of the known world, from the harsh mountains of the Land of Howling Spirits to the lush gardens of the Imperial City. You can use this map to zoom in on specific locations for a detailed view.</string>
@@ -1078,8 +1079,8 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="14454">Your time is over, old man. Just die already! Kill him!</string>
 <string id="14477">Master Radiant teaches patience and peace... what's the point? Why study for years to be a great fighter if you're not allowed to use your skills?</string>
 <string id="14515">It's a noble idea, trying to help this Songtao, but I have a feeling it's going to be more trouble than it's worth.</string>
-<string id="11266">I am looking for Fen.</string>
-<string id="11278">Pirate Base</string>
+<string id="11266">Estou procurando Fen.</string>
+<string id="11278">Base Pirata</string>
 <string id="11380">He challenges the order. He pushes above while you are where you should be.... where you must be.</string>
 <string id="11553">[Place a silver coin in the bowl.]</string>
 <string id="11559">Tyranny from external sources is easy to find and fight. Defending those who cannot defend themselves is a reasonable example.</string>
@@ -1492,7 +1493,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="11597">This is some of the lightest duty in the Empire.</string>
 <string id="11633"></string>
 <string id="11642">Glad I could help.</string>
-<string id="11667">[Success] You... you mean that, don't you? Well, I may have a bit too much fondness for the wine, but I won't turn my back on someone who needs me! Let's do it! To the Pirate Lair!</string>
+<string id="11667">[Sucesso] Você... realmente pensa isso, né? Bem, eu posso gostar demais de um pouco de vinho, mas eu jamais deixaria alguém na mão! Vamos fazer isso! Para o Covil dos Piratas!</string>
 <string id="11714">I'll whip you.</string>
 <string id="11722">As I believe I said, I have survived by not angering anyone and not appearing too skilled. I would have enjoyed killing them, but if you lost, I would have died too.</string>
 <string id="12488">These people will ignore the world and use whatever means necessary to raise themselves above their station.</string>
@@ -1594,7 +1595,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="15357">I just want to make sure this is more entertaining than simply blathering about whose walls are higher or whose philosophers really know what's what.</string>
 <string id="16562">I don't really care what you two do. I'm leaving.</string>
 <string id="16591">Launch game demos.</string>
-<string id="16598">When the slaves in the Pirate Lair were freed, Yifong begged you to find her daughter Fuyao, who was taken deeper into the pirate base. The slaves are anxious to escape, but they will wait for a short time in hopes that Fuyao can be found.</string>
+<string id="16598">Quando os escravos no Covil dos Piratas foram liberatdos, Yifong implorou para que você achasse sua filha Fuyao, que foi levada para as profundezas da base pirata. Os escravos estão anciosos para fugir, mas eles irão esperar um pouco com esperança de Fuyao ser achada.</string>
 <string id="17138">Clear</string>
 <string id="17209">used.</string>
 <string id="17211">Item Lost: &lt;CUSTOM0&gt;</string>
@@ -1710,7 +1711,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="16563">I think the easiest way to solve this is to get rid of both of you.</string>
 <string id="16580">Dragonfly Landing Pad</string>
 <string id="16590">Game Demos</string>
-<string id="16597">Fuyao is somewhere in the Pirate Lair. Find her and, if necessary, rescue her.</string>
+<string id="16597">Fuyao está em algum lugar no Covil dos Piratas. Ache ela e, se necessário, a regate.</string>
 <string id="16708">Get Red Silk Grass from Old Ming</string>
 <string id="16728">Lost Spirit</string>
 <string id="16854">Climb the bridges between the islands. Her home lies above us on the highest of the islands. Go carefully. More demons are coming. I can smell it.</string>
@@ -1775,7 +1776,7 @@ Before his departure to the unknown, the Celestial Dragon crafted the first true
 <string id="16291">Amulet Inventory</string>
 <string id="16388">If you saw no one then he must have met his end. Damn her, I know this is the work of the Forest Shadow; she has taken another from us.</string>
 <string id="16398"></string>
-<string id="16603">Yifong's daughter Fuyao was on the verge of being tortured by a pirate slave breaker in the Pirate Lair. You freed her, and she ran downstairs to be reunited with her mother. She and the rest of the slaves will now flee the pirate lair.</string>
+<string id="16603">Fuyao, filha de Yifong estava prestes a ser torturada por um pirata escravagista no Covil dos Piratas. Você a libertou, e ela correu para se reunir com sua mãe. Ela e o resto dos escravos agora irão fugir do covil.</string>
 <string id="16784">You are establishing your victories as a tradition. It certainly bodes well to see a champion who continues to fight.</string>
 <string id="16855">If I must.</string>
 <string id="17044">Recently, the wind maps have disappeared. I know that when the Emperor's men left Tien's Landing, they took all the wind maps with them. </string>
@@ -2266,7 +2267,7 @@ Sky is a dashing rogue and a skilled thief with a tongue as sharp as the twin sa
 <string id="19907">You really shouldn't waste your time here in this teahouse. The Lotus Assassins are searching the ruins for the missing piece of your amulet. You must find the pieces before they do.</string>
 <string id="19979">The crowds won't forget that anytime soon. The Silver Division is yours now. Treat it well.</string>
 <string id="20111">Hello, hello! Don't think I am ungrateful for your earlier efforts. I do, however, have much to do. Was any man ever so eternally busy as Minister Sheng?</string>
-<string id="20132">Acho que Ru, o Contramestre, é louco o suficiente para te levar se ele estiver bêbado. Hmmm... sim. Ru é certamente o único que faria a viagem. E então os piratas matariam vocês.</string>
+<string id="20132">Acho que Ru o Contramestre, é louco o suficiente para te levar se ele estiver bêbado. Hmmm... sim. Ru é certamente o único que faria a viagem. E então os piratas matariam vocês.</string>
 <string id="18272">If you defeat these veterans, you will face the Ravager, our newest champion, who tore his way through the divisions to replace the now-retired Raging Ox!</string>
 <string id="18443">Paralyzing Palm</string>
 <string id="18473">Do you have anything useful? Like weapons or magical items?</string>
@@ -2717,7 +2718,7 @@ The Black Whirlwind is a warrior of exceptional girth and immeasurable brutality
 <string id="20269">You! What are you doing here? The quarry is ours! It was ours when we lived, and it's ours when we're dead!</string>
 <string id="20282">Water come. People leave Strangler Jizu and other prisoners to die. Water come faster. We scramble, run, claw each other.</string>
 <string id="20300">I went to free them. I freed Strangler Jizu first and then... and then... he put his hands around my throat. I couldn't breathe and he... he killed me.</string>
-<string id="20408">Yifong's daughter Fuyao was on the verge of being tortured by a pirate slave breaker in the Pirate Lair. You killed the slave breaker, but you left Fuyao in her cage, giving her a valuable lesson in self reliance.</string>
+<string id="20408">Fuyao, filha de Yifong estava prestes a ser torturada por um pirata escravagista no Covil dos Piratas. Você matou o escravagista, mas deixou Fuyao em sua vela, dando a ela uma valiosa lição sobre auto suficiência.</string>
 <string id="20461">Filter - All Active Quests</string>
 <string id="20577">Imperial Soldier</string>
 <string id="20755">Despite that, it still seems the most likely place. He'll be slowed down by that load. You could still catch him if you hurry!</string>
@@ -3171,7 +3172,7 @@ As formas e golpes do Dragão da Tempestade permitem ao mestre invocar o poder d
 <string id="22963">Sua presença me fez esquecer a vergonha de Gao, mas parece que sua... saída antecipada das cavernas veio na hora certa.</string>
 <string id="23132">Se quer aprender a lutar, fale com o Primeiro Irmão. Agora se quer *ver* uma grande luta, assista o Terceiro Irmão em ação.</string>
 <string id="23152">Você de novo. Lutarei mais uma vez se quiser, mas talvez seja prudente lutar contra o Quinto Irmão depois... se já não tiver lutado. A escolha é sua.</string>
-<string id="23188">Zhong vindo. Zhong ir casa agora</string>
+<string id="23188">Zhong vindo. Zhong ir casa agora.</string>
 <string id="23194">Quing, o Impiedoso</string>
 <string id="23206">Te peguei!</string>
 <string id="23300">Nosso... meu. Tudo meu. Vivo, morto.. pouco importa. Tudo meu.</string>
@@ -3709,7 +3710,7 @@ Você foi atraído para cá porque tem olhos de guerreiro. Você vê as ondas qu
 <string id="23856">É engraçado o que dá pra descobrir se perguntar na hora certa - como quando se tem uma faca no cangote de alguém.</string>
 <string id="23858">Kang, o Maluco, é um sujeito perspicaz. São necessárias duas pessoas para destrancar a porta. No alto, há uma plataforma com a alavanca de destravamento.</string>
 <string id="23862">Travado</string>
-<string id="24043">Acho que Ru, o contramestre, é louco o suficiente para te levar, se estiver bêbado. Hmmm... sim. Ru é certamente o único que faria a viagem. E quando chegasse lá, os piratas te matariam.</string>
+<string id="24043">Acho que Ru o Contramestre, é louco o suficiente para te levar, se estiver bêbado. Hmmm... sim. Ru é certamente o único que faria a viagem. E quando chegasse lá, os piratas te matariam.</string>
 <string id="24046">O que você pode me dizer sobre esses piratas?</string>
 <string id="24075">Ela é muito chata para conversar. Sempre olha pro seu ombro, como se houvesse algo mais interessante acontecendo atrás de você.</string>
 <string id="24103">Irmão do Imperador? Eu pensei que os dois irmãos dele tivessem morrido há vinte anos. O Mestre Li diz muitas coisas estranhas. Você provavelmente ouviu mal.</string>
@@ -4019,8 +4020,7 @@ Você foi atraído para cá porque tem olhos de guerreiro. Você vê as ondas qu
 <string id="24461">Volte ao Mosteiro das Três Montanhas e conte ao abade sobre seu êxito.</string>
 <string id="24483">Demônio do Fígado</string>
 <string id="24593">Se você quiser mais informações sobre a Escola Leopardo Negro, fale com o Primeiro Irmão Kai.</string>
-<string id="24596">
-Não faço ideia, embora ele tenha sido muito veemente em condenar o Mestre Falcão Sorridente. Talvez ele tenha se cansado de todas as discussões aqui e decidiu partir.</string>
+<string id="24596">Não faço ideia, embora ele tenha sido muito veemente em condenar o Mestre Falcão Sorridente. Talvez ele tenha se cansado de todas as discussões aqui e decidiu partir.</string>
 <string id="24611">Me perdoe. Eu não deveria falar assim com um membro da platéia. Se você tiver perguntas, fale com Qui, o Promotor.</string>
 <string id="24636">Nós nos enfrentamos e eu provei ser mais forte. Não há vergonha nisso para você. Na verdade, eu adoraria ter a chance de me testar contra você mais uma vez.</string>
 <string id="24644">Preciso saber mais sobre o ritual antes de você partir.</string>
@@ -4423,7 +4423,7 @@ Abbot Song's attacks can damage spirits.
 The abbot of the doomed Spirit Monks, Abbot Song serves the Water Dragon, even in death. His hope for redemption lies with you. 
 
 </string>
-<string id="27574">Where can I find Ru the Boatswain?</string>
+<string id="27574">Onde eu posso encontrar Ru o Contramestre?</string>
 <string id="27606">He has become a very important man here, with the help of a group called the Guild.</string>
 <string id="27714">You can concentrate better, slowing down the world around you even more.</string>
 <string id="27813">Back on the farm, I ain't never seen so many people and buildings in one place. 'Cept for livestock. But I guess they ain't people... or buildings.</string>
@@ -4497,7 +4497,7 @@ This weapon will do a moderate amount of damage over time. The Chi cost for Clou
 <string id="27705">Where would I find an Inscrutable Power Source?</string>
 <string id="27837">Price? What are you talking about... oh! I get it! My old father warned me about your type. I ain't lookin' to buy me no woman. No lady-for-hire type gals for this country boy.</string>
 <string id="27842">Where is Beggar's Pier?</string>
-<string id="27843">Doctor An has already pronounced the poor girl dead. The Doctor wouldn't say what killed her, though. I suspect a weakness of the heart or some such.</string>
+<string id="27843">A doutora An já declarou a morte da pobre garota. No entanto, a doutora não disse o que a matou. Suspeito que tenha sido uma fraqueza do coração ou algo do gênero.</string>
 <string id="27851">[Success] I mean no offence, it's just.... I see your point. Here take this and don't tell the others!</string>
 <string id="27860">The Emperor's Tomb is a cherished landmark here in the city. Why would somebody destroy it?</string>
 <string id="27864">I believe they feel Kai Lan's actions were not... appropriated to the situation. You shouldn't have to fear assassins again, not after that message.</string>
@@ -4967,7 +4967,7 @@ A temporary shield that absorbs and inflicts a moderate amount of damage. The Ch
 </string>
 <string id="28317">A vial of sulfurous water</string>
 <string id="28355">By order of the Emperor and the Lotus Assassins, state your name and purpose for being in the Imperial City!</string>
-<string id="28412">Then again, watching Han stumble to Doctor An every time he tries to handle the real Bronze Division fights is one of the most entertaining things about this place.</string>
+<string id="28412">Por outro lado, ver Han tropeçar na Doutora An toda vez que tenta lidar com as verdadeiras lutas da Divisão Bronze é uma das coisas mais divertidas desse lugar.</string>
 <string id="28536">Dawn Star</string>
 <string id="28539">Sky</string>
 <string id="28542">Fortaleza dos Assassinos de Lótus</string>
@@ -5245,7 +5245,7 @@ These magical projectiles have the uncanny ability to track enemy ships. Each mi
 <string id="30121">Ah, there you are, my student. Your bout with Jing Woo had a surprising end. I hope I have not caused you to grow complacent in practice bouts.</string>
 <string id="30252">And I should get back to the students. There is so much I need to do. I barely know where to begin. Thank you again for everything.</string>
 <string id="30547">What do you know about the airships?</string>
-<string id="30551">Assassino de Lótus?</string>
+<string id="30551">Assassinos de Lótus?</string>
 <string id="30648">Han isn't a champion, exactly, but he's solid enough that all fighters must beat him before they can leave the qualifiers.</string>
 <string id="30677">It's nothing to concern yourself with. If anything comes up with the Guild or the Serpent, I will negotiate and delibertate with them, not you.</string>
 <string id="30706">Things are... interesting right now. Be as careful walking the streets as you are in the ring. I don't think Kai Lan is pleased with your progress.</string>
@@ -5775,7 +5775,7 @@ Debates still rage on the subject, but the evidence is there to support such cla
 <string id="33241">If you go around the side of the teahouse, you'll see a path leading up to the town square, the highest point in Tien's Landing.</string>
 <string id="33297">Goodbye, great one. It is always a pleasure speaking with you, the hero of Tien's Landing.</string>
 <string id="33337">Why is this town called Tien's Landing?</string>
-<string id="33391">Where can I find Ru the Boatswain?</string>
+<string id="33391">Onde eu posso encontrar Ru o Contramestre?</string>
 <string id="33498">Follow SumYungGuy on his patrol route as he checks up on the bomb. Then defuse it.</string>
 <string id="33500">Be a retard</string>
 <string id="33540">Ghost Trouble</string>
@@ -5793,7 +5793,7 @@ Debates still rage on the subject, but the evidence is there to support such cla
 <string id="31694">This is Sweet Poison Lyn, a master of the toxicant arts.</string>
 <string id="31722">[Intimidation] How big are the bets on this match? Can you afford leaving it to chance?</string>
 <string id="31745">From what I hear, you and I will meet next. I'm really looking forward to it.</string>
-<string id="31919">Do you know where I can find Ru the Boatswain?</string>
+<string id="31919">Você sabe onde posso achar Ru o Contramestre?</string>
 <string id="31937">Goodbye.</string>
 <string id="32262">How you made it to me is mystifying, but since we meet next, should I notify any kin after I crush your spirit?</string>
 <string id="32391">Look to yourself, brother. You would have done the same.</string>
@@ -7028,7 +7028,7 @@ This manual outlines the step by step process for drilling a small hole in the s
 <string id="33956">Unless you have business with the Serpent, go away.</string>
 <string id="33962">You have bought a pre made muffin Mix. Proceed to bake.</string>
 <string id="34003">Who are you?</string>
-<string id="34026">For future reference, Doctor An carries a selection of potent ginseng. You'll thank me for that tidbit in twenty years when your, ah...foundation's a little shaky.</string>
+<string id="34026">Para referência futura, o Dra. An tem uma seleção de ginseng potente. Você me agradecerá por essa dica daqui a vinte anos, quando sua base estiver um pouco instável.</string>
 <string id="34099">Peasant</string>
 <string id="34166">What do you need?</string>
 <string id="34276">Sailor</string>
@@ -7618,7 +7618,7 @@ Many in the Jade Empire have heard of Legendary Strike, but few have actually se
 <string id="38681">[TEMP] DESC ITEM_WEAPON_DUALSWD_HOOKS_LVL2</string>
 <string id="38706">[TEMP] DESC ITEM_WEAPON_HALBERD_SPADES_LVL3</string>
 <string id="38723">Workshop</string>
-<string id="38744">Shops we have. Mechanic Hin Goo does a smooth trade in flyer parts, for instance. There's Doctor An in the arena and other merchants in the streets.</string>
+<string id="38744">Lojas que temos. O Mecânico Hin Goo faz um bom comércio de peças de flyer, por exemplo. Há o Doutora An na arena e outros comerciantes nas ruas.</string>
 <string id="38946">So, the Outlander has met his match. I might have guessed you would be the one to deal with that noisy fool.</string>
 <string id="38969">Can you tell me where to find the Inquisitor Recruiter?</string>
 <string id="38970">I should be going. Goodbye.</string>
@@ -7830,7 +7830,7 @@ Chi charge adds damage to Slam **</string>
 <string id="39227">[TEMP] Hidden Fist Description Level 3</string>
 <string id="39234">[TEMP] Hidden Fist Description Level 10</string>
 <string id="39475">You must destroy my body in the palace to weaken him, but there is more you can do. I see within you the knowledge of his child. If it lives, Li's rage can be proven false.</string>
-<string id="39616">Rockets</string>
+<string id="39616">Foguetes</string>
 <string id="39630">Ravager</string>
 <string id="39779">Toad Demon</string>
 <string id="40002">Sounds like you don't like him very much.</string>
@@ -7971,7 +7971,7 @@ This gem watches over your Health, Chi, and Focus. If any one drops below 75%, t
 <string id="41917">There must be a way out of this inn. Perhaps the back rooms hold some clues.</string>
 <string id="41955">[A non verbal utterance of shock before feinting.]</string>
 <string id="42008">Get up, you snivelling cur! I'll bet this boy cleaning the dock could do a better job fetching our wine! Screw up again and I'll slit your throat!</string>
-<string id="42044">Pirate Cheung in the Pirate Lair suggested a way to take out a number of enemies at once: Set fire to the old ship, wait for the pirates to run out onto the pier, and cut the rope near Pirate Cheung. This rope holds up an old cannon that will obliterate the pier and the pirates.</string>
+<string id="42044">O Pirata Cheung no Covil dos Piratas sugeriu uma forma de lidar com vários inimigos de uma vez: Botar fogo no velho navio, esperar os piratas correrem para o pier e então cortas a corda perto do Pirata Cheung. Essa corda segura um velho canhão que irá obliterar o pier e os piratas.</string>
 <string id="42196">This... this is him! My... my poor darling. Chan Tuo. He is truly dead after all. I... I could not bring myself to believe it.</string>
 <string id="42205">You must be the Mister Ren I've heard about.</string>
 <string id="42236">But what word from the wastes of the Horselords? Ah! What is this? Why, 'tis Lady Fourteen Flowers! We can only hope she brings word.</string>
@@ -8166,7 +8166,7 @@ Warriors willing to tread a darker path learn that a confused mind is a weakened
 <string id="40697">Feng... you... you really do care. Then all this time... my cursing. It was wrong.</string>
 <string id="40710">What? *No!*</string>
 <string id="40714">Reports suggest he is well over seven feet tall, and fully armed. This man is very dangerous.</string>
-<string id="41250">[Intuition] A useless drunk couldn't have helped me reach the pirate lair.</string>
+<string id="41250">[Intuição] Um bêbado inútil não poderia me ajudar a chegar no covil dos piratas.</string>
 <string id="41266">Want to help out with this little problem? Maybe make a little silver on the side?</string>
 <string id="41321">I have not forgotten the sacrifices you made to bring her back to me. I told you that I would repay you if I had the chance.</string>
 <string id="41332">Anything else you wanted to know?</string>
@@ -8359,7 +8359,7 @@ Forged under an auspicious comet, this staff was originally a gift for the Water
 <string id="41136">You clearly do not understand how complex life can be. Why, if I just stopped drinking wine... I'd... I'd... I'd probably have a better chance at finding a wife, I suppose.</string>
 <string id="41247">Yes you can. Just stop drinking.</string>
 <string id="41329">In Tien's Landing, Minister Sheng asked you to go upriver and destroy the river pirates who plague the town and its outlying settlements.</string>
-<string id="41360">Go to the ruins and find Ru the boatswain.</string>
+<string id="41360">Vá para as ruínas e encontre Ru o Contramestre.</string>
 <string id="41363">Found Ru</string>
 <string id="41367">Reach the Pilgrim's Rest Inn.</string>
 <string id="41368">If there's any help to be had reaching the Imperial City, a nearby inn called the Pilgrim's Rest seems the best place to start looking.</string>
@@ -8395,7 +8395,7 @@ Forged under an auspicious comet, this staff was originally a gift for the Water
 <string id="42483">My needles, used properly, can enhance your strength, restore your inner vitality, and unlock energies you barely knew your body held.</string>
 <string id="42490">What I do know is that several of the techniques pioneered by what we call the "new schools" would have astonishing effects on one with your energy.</string>
 <string id="42502">But I can't allow myself to take the high road in this manner. Am I the Heavenly Lily or the Silk Fox? I am lying to everyone in some way. </string>
-<string id="42518">Allow me a formal introduction. I am Doctor An, acupuncturist.</string>
+<string id="42518">Permita-me uma apresentação formal. Sou o Dra. An, acupunturista.</string>
 <string id="42521">I know you well enough. Hapless Han stumbled in here for yet another treatment after you defeated him.</string>
 <string id="42684">Legendary Strike</string>
 <string id="42686">Placeholder standard slam description.</string>
@@ -8544,7 +8544,7 @@ This gem watches over your Health. If your Health drops below 50%, the gem heals
 <string id="41251">You're right, it's too much work. Better just have a drink.</string>
 <string id="41278">What? Ha, that's quite... quite a question. I'm not sure who told you, but I'd appreciate it if you would keep your voice down when asking those kinds of questions.</string>
 <string id="41302">To steal from a corpse would doom its spirit.</string>
-<string id="41357">To rescue your teacher and gain vengeance, you must make your way to the pirate lair. In Tien's Landing, Minister Sheng told you that the only way to get to the pirate lair is to hire the drunken bargeman, Ru the Boatswain. Ru went off to the ruins, so you must seek him there.</string>
+<string id="41357">Para resgatar sua professora e se vingar, você deve ir ao covil dos piratas. No Porto de Tien, o Ministro Sheng te falou que a única forma de chegar no covil dos piratas é contratar o barqueiro bêbado, Ru o Contramestre. Ru foi para as ruínas, então você deve procurá-lo lá.</string>
 <string id="41505">I hope you find Dawn Star. She was always kind, if a little strange.</string>
 <string id="41517">No chance. It's braced from the other side. You can't get in unless you're a member.</string>
 <string id="41525">I know I was wrong; I admit it. But it doesn't make it hurt any less. I guess I just have to accept the fact that I'm never going to find a husband.</string>
@@ -8685,7 +8685,7 @@ Peace never lasts, though, and before long rumors reached you of trouble in a my
 <string id="41370">Cleanse the Forest</string>
 <string id="41506">You don't think Gao had something to do with Dawn Star disappearing, do you?</string>
 <string id="41519">Ai Ling is inside, if you want to talk to her.</string>
-<string id="41531">Let's see... there's Ru the Boatswain, but he's nothing but a drunk. My boys have had more than a few run-ins with him over the years. He's definitely out.</string>
+<string id="41531">Vejamos... tem o Ru o Contramestre, mas ele é só um bêbado. Meus rapazes tiveram algumas aventuras com ele ao longo dos anos. Ele definitivamente não está mais no jogo.</string>
 <string id="41532">Hmmm... Chumin the Craftsman is single. I don't know him that well, but he seems like a good man. He has a home in the southwest corner of the town.</string>
 <string id="41632">I'm afraid he's already running a tab under your name. Runs in here more often than the hourglass turns. I can't extend credit to you as well.</string>
 <string id="41646">I'm sorry? It was my understanding that I run this establishment.</string>
@@ -9414,7 +9414,7 @@ The treacherous advisor to the great Emperor Sun Jin ordered the Order of the Lo
 <string id="45922">But I have tried! I tried to cross the puddle so many times, but I just can't!</string>
 <string id="45932">I could help you out... if you pay me.</string>
 <string id="46004">I can accept intriguing. I would prefer... stimulating.</string>
-<string id="46206">To find Master Li and Death's Hand, you must make your way to the Pirate Lair. Only Ru the Boatswain can take you there. You found Ru and convinced him to take you there. He will wait for you by his small pier in Tien's Landing.</string>
+<string id="46206">Para achar o Mestre Li e a Mão da Morte, você deve ir até o Covil dos Piratas. Apenas Ru o Contramestre pode te levar lá. Você achou Ru e o convenceu a te levar lá. ele vai te esperar no pequeno pier dele, no Porto de Tien.</string>
 <string id="44483">**TEMP** Level up description for  Drunken Master Level 6 Choice 2</string>
 <string id="44522">**TEMP** Level up description for  Black Mantis Level 9 Choice 3</string>
 <string id="44523">**TEMP** Level up description for  Black Mantis Level 10 Choice 1</string>
@@ -9890,7 +9890,7 @@ Rumored to be the eye of a great demon lord who fell from his place in the Celes
 <string id="45970">He was a dedicated young man, despite his inexperience. I do not understand why Master Li tolerated Gao even as long as he did. You must find Gao. This cannot go unanswered.</string>
 <string id="45999">Of course, great one! I will return to my village, and lead an upright life of farming and praying. Thank you for sparing me. Thank you!</string>
 <string id="42998">It's done. The bones of the children are buried at last. I just... I just wish I could do more.</string>
-<string id="42999">Her name is Doctor An.</string>
+<string id="42999">Seu nome é Doutora An.</string>
 <string id="43006">Actually, I don't feel like helping you right now.</string>
 <string id="43009">I could bring the doctor to help you.</string>
 <string id="43161">Few people know what happened. Dirge is a remote temple located high in the mountains. There were no worshippers, save for the Spirit Monks themselves.</string>
@@ -9952,7 +9952,7 @@ Rumored to be the eye of a great demon lord who fell from his place in the Celes
 <string id="45957">Why are you so scared of the puddle?</string>
 <string id="45969">I'll think about it.</string>
 <string id="46022">[Intuition] If you don't demand what you want, despite the consequences, you cannot claim it is worthwhile.</string>
-<string id="46205">To find Master Li and Death's Hand, you must make your way to the Pirate Lair. Only Ru the Boatswain can take you there. You found Ru and convinced him to take you there. He will wait for you by his small pier in Tien's Landing.</string>
+<string id="46205">Para achar o Mestre Li e a Mão da Morte, você deve ir até o Covil dos Piratas. Apenas Ru o Contramestre pode te levar lá. Você achou Ru e o convenceu a te levar lá. ele vai te esperar no pequeno pier dele, no Porto de Tien.</string>
 <string id="43079">Hello there. Have you come to see the few items I have, or are you just visiting?</string>
 <string id="43205">Everything I am, I owe to the Emperor.</string>
 <string id="43254">The village is as quiet as ever. Why does Master Li seem so concerned all the time?</string>
@@ -10909,7 +10909,7 @@ Many martial artists criticize the White Demon style for being slow and ponderou
 <string id="49746">This is not the glorious task the Water Dragon said was before me.</string>
 <string id="49799">Is there something I could do to help?</string>
 <string id="49801">Configuration of the Snake</string>
-<string id="49894">Go upriver to the pirate base.</string>
+<string id="49894">Suba o reio até a base pirata.</string>
 <string id="49977">Golem Press Room</string>
 <string id="49980">Rocks</string>
 <string id="49981">Rocks</string>
@@ -11056,7 +11056,7 @@ Many martial artists criticize the White Demon style for being slow and ponderou
 <string id="51500">What is there to do around here?</string>
 <string id="51592">Master Gang told you to defeat some ghosts unleashed by his rival, Master Shin. Gang clearly does not expect you to survive. Return to him when you are done.</string>
 <string id="51653">***TEMP WIN ROUND 7</string>
-<string id="51732">Where can I find Ru the Boatswain?</string>
+<string id="51732">Onde eu posso encontrar Ru o Contramestre?</string>
 <string id="51982">I weaken... but listen. Endings come at their own pace. You would better serve your cause by asking where it began. Question why the path is there, not where it leads.</string>
 <string id="52000">What happened to the forest?</string>
 <string id="52133">To question that is to question the nature of the Jade Empire, and I am not... not many people are willing to do that.</string>
@@ -13226,7 +13226,7 @@ All attacks do 20% more damage.</string>
 <string id="61301">[Success] I suppose it would be bad for my reputation, and you're well known enough that word would get around. Fine, I'll knock off a bit of silver.</string>
 <string id="61344">[Intuition] How large is your profit on this herb? Large enough to justify this kind of reluctance?</string>
 <string id="61353"></string>
-<string id="61391">[It looks like Ru the Boatswain has drunk himself into a stupor. Good thing Kang has offered to let you use the Dragonfly.]</string>
+<string id="61391">[Parece que Ru o Contramestre bebu até entrar em coma. A boa notícia é que Kang deixou você usar a Libélula dele.]</string>
 <string id="61397"></string>
 <string id="61409">Flower of the Field? Hing sent you here for his Flower and did not even mention my name?</string>
 <string id="61667">We're sailors, we don't belong on land. If we could just get our ship back on the water, everything would be fine, but that won't happen until someone finds a way to close the dam.</string>
@@ -14134,7 +14134,7 @@ Of particular note are reports of an enormous cloud that rises miles into the ai
 <string id="62110">Well, if that's the case, perhaps I should make sure to accommodate as many people as possible. I don't want to be on the losing side of... anything.</string>
 <string id="62128">Did you? I have a niece by that name. Is she well?</string>
 <string id="62143">Come to think of it, I did hear something odd, like someone was carrying a load and not enjoying it.</string>
-<string id="62546">Do you know where I can find Ru the Boatswain?</string>
+<string id="62546">Você sabe onde posso achar Ru o Contramestre?</string>
 <string id="62662">[Success] Now, look... there's no need to get hasty here. All my things are scattered around. In graves and stuff. Here, just take... take this silver and leave me alone!</string>
 <string id="62686">I need you to take me to the pirate camp.</string>
 <string id="62878">[Lie] I hope it's worth the fifty silver it cost me.</string>
@@ -14416,7 +14416,7 @@ Words are only wasted describing these equine horrors, for their appearances are
 <string id="71454">You're the first person to shake up the Gold Division in a long time. Keep it up!</string>
 <string id="71460">Khana piled through all those fights unbeaten, but she's exceptionally skilled.</string>
 <string id="71485">The Bronze Division is where the professionals cut their teeth. I'm sure you can manage it.</string>
-<string id="71493">I wish Doctor An were less busy. Her treatments are marvelous!</string>
+<string id="71493">Gostaria que a Dra. An estivesse menos ocupada. Seus tratamentos são maravilhosos!</string>
 <string id="71496">Don't let the early wins go to your head. That ogre is nothing but a beast.</string>
 <string id="71497">You're too skilled for the qualifying division. You won't be there long.</string>
 <string id="71547">"Khana's unbeaten streak ends now," I told myself.</string>
@@ -15263,7 +15263,7 @@ This blade is claimed by two legends, one from the Prosperous East and one from 
 <string id="71590">Since you moved past the Silver Division, things have been too hectic for us to keep an eye on anything. Soldier's less concerned with the arena's politics these days anyway.</string>
 <string id="71595">If the larger organization's anything like the Serpent's, they're power hungry maniacs. Kai Lan flaunts his power and corruption. He's not a man you want to cross.</string>
 <string id="71611">What do you want to talk about?</string>
-<string id="71613">Let's say that my treatment methods are more unorthodox than Doctor An's, but no less effective.</string>
+<string id="71613">Digamos que meus métodos de tratamento sejam mais pouco ortodoxos do que os do Dra. An, mas não menos eficazes.</string>
 <string id="71667">Tell me about the elder Fong.</string>
 <string id="71682">Neither. I want something else.</string>
 <string id="71701">Yes, yes. I know.</string>
@@ -19422,7 +19422,7 @@ This section of the Tome makes it clear that the ritual must be performed at the
 <string id="89706">Look, we have fresh blood. Another soul for the forge, or a new pet for the masters? We don't need more competition for attention.</string>
 <string id="89709">You spout big words, but you are in no position to back them up.</string>
 <string id="89710">We are losing status to the golem army and you want to take more attention away from us? I think you need to prove your worth.</string>
-<string id="89760">Help him, Doctor An.</string>
+<string id="89760">Ajude-o, Doutora An.</string>
 <string id="90012">We're all fighters. We are all dangerous.</string>
 <string id="90032">Why is it called the Black Leopard School?</string>
 <string id="90059">Storm Dragon Style</string>
@@ -24131,7 +24131,7 @@ Of the observable phenomena, three major ones are the most auspicious: comets, t
 <string id="101217">Your followers will occupy the Lotus Assassins while you challenge the Emperor in the throne room.</string>
 <string id="101261">You lie, mortal. This place is the domain of Gao. Not even the Lotus Assassins know about it. He did not send you! </string>
 <string id="101269">Uh... it's okay. Gao sent me.</string>
-<string id="101370">Find Dragon Powder and Rockets</string>
+<string id="101370">Achar Pólvora de Dragão e os Foguetes</string>
 <string id="101394">Some sort of magic binds this demon. I never expected Gao the Greater to be so powerful.</string>
 <string id="101433">Just give up now.</string>
 <string id="101479">They took my boy and said I had to find you and lead you into an ambush or they would kill him.</string>
@@ -25513,7 +25513,7 @@ There seems to be little else of interest on the page, except for a doodled pict
 <string id="103336">This advanced shield will not only protect your ship, but it will cause significant damage to any enemies unfortunate enough to collide with it. The Chi cost for Spirit's Calling is high.</string>
 <string id="103374">Your question would be better directed at his favored student. She was at the school for three years before I arrived.</string>
 <string id="103441">You suggest that the only reason I feel bad is that I allow it. It is not the worst idea I have ever heard, but your approach is very... indelicate.</string>
-<string id="103451">Seeing those people enslaved in the pirate lair has brought unexpected memories. I don't claim to have suffered as they have, but some things are similar.</string>
+<string id="103451">Ver essas pessoas escravizadas no covil dos piratas lhe trouxe memórias inesperadas. Eu não digo que sofri como elas, mas foi algo parecido.</string>
 <string id="103455">I just wanted to talk about what we have seen. You are all that I have left, and as a friend, I value your perception.</string>
 <string id="103464">[Failure] No, I understand what you are unwilling to say. This isn't the time for personal concerns, even among old friends.</string>
 <string id="103465">No, I didn't have anything pressing on my mind, although your company is always welcome. We seem so far from anything familiar.</string>
@@ -25638,7 +25638,7 @@ There seems to be little else of interest on the page, except for a doodled pict
 <string id="103388">Well, this has already become an educational trip. From what you discussed with Hui, it would seem we are indeed tied to important events.</string>
 <string id="103405">I'm not sure I can support that position. No one deserves to be abandoned. I have... personal experience with that feeling.</string>
 <string id="103412">Our time in the forest was very troubling to me. To see such distance between the concerns of men and spirits... is something I am still getting used to.</string>
-<string id="103432">Yes, you are an outsider too, albeit one with power to change your world. I think the slaves in the pirate lair would greatly appreciate your skill in defense.</string>
+<string id="103432">Sim, você também é um estrangeiro, mas um com poder para mudar o mundo. Eu acredito que os escravos do covil dos piratas irão apreciar muito suas habilidades em defesa.</string>
 <string id="103446">Perhaps we will talk again. You have changed from the child I thought I knew.</string>
 <string id="103447">You are infuriating! Do you claim that I could not possibly know a similar pain unless I too was made a slave?</string>
 <string id="103463">[Success] It is gratifying to hear you say so. I never meant to be a distraction. I have just always found the company of close friends very comforting in difficult times.</string>
@@ -27400,7 +27400,7 @@ The last section you found, however, warns that performing the ritual at a shrin
 <string id="107812">It is all right. I don't mind. But... I think that is enough for now.</string>
 <string id="107820">Lost Spirit</string>
 <string id="107838">A Mysterious Token</string>
-<string id="107873">Explore the pirate lair to find a new flyer.</string>
+<string id="107873">Explore o covil dos piratas para achar um novo panfleto.</string>
 <string id="107886">Talk to Bei</string>
 <string id="107895">Bei deserves to know that his fiancée has called off the wedding.</string>
 <string id="107896">You told Lan about Bei promising to marry Ai Ling, and she didn't take the news well.</string>
@@ -27434,7 +27434,7 @@ You have come far, from borderland school to the ruins of Dirge, and now the fat
 <string id="107815">You're right! I'd be unleashing a monster on an unsuspecting female populace.</string>
 <string id="107850">Token and complete</string>
 <string id="107860">Speak with Minister Sheng</string>
-<string id="107874">Ru the Boatswain has agreed to transport you back and forth between the pirates' island and the docks of Tien's Landing until you replace your crashed flyer. The pirates that hold the flyers may not be quite so helpful.</string>
+<string id="107874">Ru o contramestre concordou em fazer o trajeto entre a ilha dos piratas e o Porto de Tien para você até que seu --FLYER-- seja substituído. Os piratas que tem --FLYERS-- podem não ficar felizes em te ver.</string>
 <string id="107882">Talk to Ai Ling</string>
 <string id="107884">Baker Bei told you that Ai Ling ordered the beatings. He wants you to convince her to leave him alone, and he suggested that you speak to her at the boathouse, the headquarters of her gang.</string>
 <string id="107887">You could talk to Bei again and give him a chance to tell his side of the story.</string>
@@ -27523,7 +27523,7 @@ The defeat of Emperor Sun Hai was supposed to set things right, but with one car
 <string id="107545">Health Shield</string>
 <string id="107572">[TEMP] DESCRIPTION item_gem_shield_focus_III</string>
 <string id="107576">This gem turns you into a spirit for 60 seconds. You gain all the resistances of a spirit for that time.</string>
-<string id="107600">[The ignition pan now has powder. Pull the lever to launch the rockets.]</string>
+<string id="107600">[A bandeja de ignição agora tem pólvora. Puxe a alavanca para lançar os foguetes.]</string>
 <string id="107754">On second thought, I'd rather not exchange my weapon.</string>
 <string id="107756">Chapter 4</string>
 <string id="107759">Chapter 7</string>
@@ -27607,7 +27607,7 @@ Restoring the fountains of Dirge has allowed the Water Dragon to grant you a sec
 <string id="107814">That is like suggesting the moon might give up it's chase of the stars. I have more chance of becoming emperor than of gaining my freedom.</string>
 <string id="107839">There must be some explanation for the token in your possession. Perhaps the lion symbol is a clue.</string>
 <string id="107842">An Ancient Test</string>
-<string id="107872">Explore the Pirate Lair</string>
+<string id="107872">Explore o Covil dos Piratas</string>
 <string id="107901">Lan was a bit surprised when you told her Ai Ling was dead, but she was relieved to know that Bei was safe. Maybe the two of them will have a long and happy life.</string>
 <string id="107918">Fighting Pit</string>
 <string id="107954">Not long after you acquired your weapon, word arrived that the bandits' main force had arrived on the beach. Master Li hasn't returned, so it falls to you to help defend the town.</string>
@@ -27681,7 +27681,7 @@ Think upon what you have read here, and take your lessons to the meditation whee
 <string id="107801">I have a little something tucked away for anyone who can best Kia Min's feat. That includes you, of course, but any attempt will have to wait until she is healed.</string>
 <string id="107804">I'm in a hurry. Just show me this new stock of yours.</string>
 <string id="107832">Pages from the Tome of Release (1/5)</string>
-<string id="107870">The pirates nearby are known to have flyers, but the only man foolish enough to risk traveling to their lair is Ru the Boatswain, the town drunk. You'll have to find some way to convince him to take you.</string>
+<string id="107870">Os piratas da região são conhecidos por ter --FLYERS--, mas a única pessoa doida o suficiente para arriscar se aventurar por lá é Ru o Contramestre, o bêbado da cidade. Você terá que achar um modo de convencê-lo a te levar lá.</string>
 <string id="107879">Bei is usually down at Beggar's Pier in the southeast section of Tien's Landing.</string>
 <string id="107912">Bei claims he never proposed to Ai Ling. One of them is lying, and the only way to solve this problem is by getting them both together.</string>
 <string id="107939">Hui the Brave is a trusted and very loyal servant of Master Li. Upon his order, she has waited many years in Tien's Landing, preparing for your arrival. She seems eager to share what she knows, having waited so long for this moment.</string>
@@ -27838,7 +27838,7 @@ The cogs whirl their graceful dances, but they grow tired unless they drink of t
 <string id="107853">After finding the old master's token and placing it in the lion statue, the test changed. You managed to solve this new challenge, earning a reward clearly intended for students who explored their surroundings.</string>
 <string id="107855">Whatever has changed in the statue, it still seems to function, leaving you with a mystery that begs to be solved.</string>
 <string id="107858">Your earliest memories are of the town of Two Rivers, the school you call your home, and of Master Li, the man who raised and trained you from birth. Now, as your lessons draw to a close, you can only wonder what the future has in store.</string>
-<string id="107868">Find Ru the Boatswain</string>
+<string id="107868">Encontra Ru o Contramestre</string>
 <string id="107910">Talk to Ai Ling</string>
 <string id="107970">Your discussion with Master Li revealed many things: his relationship to the Emperor, your orphaning and subsequent rescue at his hands, and the truth about the restless dead. It is a lot to digest, but a mysterious cave under the school might hold answers.</string>
 <string id="107974">After acquiring the artifact called the Dragon Amulet, you encountered several ghosts, including a mysterious female spirit who spoke in riddles. She claimed you were "the last Spirit Monk," but she explained no more.</string>
@@ -28329,7 +28329,7 @@ The cogs whirl their graceful dances, but they grow tired unless they drink of t
 <string id="108495">Search the Lower Mines</string>
 <string id="108525">Why are you here?</string>
 <string id="108557">My search led me here, to the lair of Gao the Greater. His men took my daughter, and I meant to even the score.</string>
-<string id="108602">According to the Rat Demon, the Lotus Assassins are using Dragon Powder fueled rockets to clear a way to the ruins of Tien's Landing. Find the powder somewhere near their camp and then try to clear the way into the ruins.</string>
+<string id="108602">De acordo com o Rato Demômio, os Assassinos do Lótus estão usando foguetes com Pólvora do Dragão para abrir caminho para as ruínas do Porto de Tien. Ache pólvora perto do acampamento deles e tente abrir caminho para as ruínas. </string>
 <string id="108608">Meet the Recruiter</string>
 <string id="108629">Hou suggested swapping the "honor gift" Sheng wants to give Fang with highly insulting turtle eggs. Track down Sheng at the Ministry hostel in the Golden Way.</string>
 <string id="108675">Mr. B0b</string>
@@ -28417,7 +28417,7 @@ The cogs whirl their graceful dances, but they grow tired unless they drink of t
 <string id="109471"></string>
 <string id="109492">Evade</string>
 <string id="109494">Attack Other Opponents</string>
-<string id="109504">[The rockets have already fired.]</string>
+<string id="109504">[Os foguetes já foram lançados.]</string>
 <string id="109509">[Place the dragon powder in the tray.]</string>
 <string id="109610">[TEMP] generic_training_mind_5</string>
 <string id="109616">[TEMP] generic_training_health_1</string>
@@ -28504,7 +28504,7 @@ The cogs whirl their graceful dances, but they grow tired unless they drink of t
 <string id="109472">What was the most difficult? Hmm... reloads. Piecing those golems back together isn't easy, to say nothing of getting the blood out of your robes. We had a disappearing dye that helped, but it just doesn't hit the wall right, you know?</string>
 <string id="109495">Support</string>
 <string id="109499">[You trigger the igniter.]</string>
-<string id="109506">[Fire the rockets.]</string>
+<string id="109506">[Lançar foguetes.]</string>
 <string id="109632">[TEMP] generic_training_charm_II</string>
 <string id="109636">[TEMP] generic_training_intuition_III</string>
 <string id="109663">That's none of your business, rat!</string>
@@ -28665,8 +28665,8 @@ The cogs whirl their graceful dances, but they grow tired unless they drink of t
 <string id="109386">The last time I was talking to the town's illustrious leader, he mentioned a young hero who had "closed the dam on behalf of the mighty Minister Sheng." Good work!</string>
 <string id="109390">Let me tell you, it raises a few eyebrows at first. That's why I tell people I'm an acrobat up front these days.</string>
 <string id="109477">I think we're done here. Shut that camera off.</string>
-<string id="109498">[The igniter is lit, and you have placed a supply of dragon powder in the priming pan. The rockets should be ready to go.]</string>
-<string id="109501">[This device seems designed to fire three dragon powder fueled rockets at an old wall across the clearing.]</string>
+<string id="109498">[A ignição foi acesa, e você colocou um pouco de Pólvora do Dragão na bandeja. Os foguetes devem estar prontos para lançar.]</string>
+<string id="109501">[Esse dispositivo parece feito para disparar três foguetes com Pólvora do Dragão em uma velha parede através da clareira.]</string>
 <string id="109615">[TEMP] generic_training_spirit_5</string>
 <string id="109625">[TEMP] generic_training_focus_5</string>
 <string id="109627">[TEMP] generic_training_chi_2</string>
@@ -29325,7 +29325,7 @@ Warriors proficient in Tempest have the winds at their beck and call. Fighters w
 <string id="110789">Don't try to resist!</string>
 <string id="110833">You're nothing but talk!</string>
 <string id="110864">Is this really necessary?</string>
-<string id="110926">The strings should be in the army's outpost tower to the west of Tien's Landing, just outside the gates to the old ruins. The case rests in Gao the Greater's pirate lair.</string>
+<string id="110926">As cordas devem estar no posto avançado do exército, ao Oeste do Porto de Tien e logo na saída das velhas ruínas. A mala está no covil dos piratas do Gao o Grande. </string>
 <string id="110928">How you reach the pirates' lair is your problem. Perhaps you already know a way, or Minister Sheng may have some insight.</string>
 <string id="110046">[TEMP] DESC generic_training_intimidation_II</string>
 <string id="110165">Imperial Captain</string>
@@ -30510,7 +30510,7 @@ Miss Chan said that she was sure that her baby was named after one of her relati
 <string id="113732">[Father of the Empire, Yan Shu.]</string>
 <string id="113733">[Cursed forever in death. Unnamed One.]</string>
 <string id="113736">[A cluster of graves lies before you]</string>
-<string id="114313">The rockets opened a path to a new area. The gem must be in there somewhere.</string>
+<string id="114313">Os foguetes abriram caminho para uma nova área. A jóia deve estar em algum lugar por lá. </string>
 <string id="114434">Good luck with your search! I have to get back to the estate. So much to do.</string>
 <string id="114474">This'll be the end!</string>
 <string id="114617">I will see you dead!</string>
@@ -34672,9 +34672,7 @@ A wise monk once asked, "How can you kill a thing that is already dead?" The ans
 <string id="123706">Sailor</string>
 <string id="123724">How did you get past the ghosts?</string>
 <string id="123823">Master Black Leopard</string>
-<string id="123828">Ogres
-
-These curious beasts are not always as dangerous as their looks might imply. Those who confront one of these hulking monstrosities should treat them with caution, however, for despite the ogres' obvious skill at making weapons and armor, they are little more than wild animals. Although ogres are typically resistant to earth and air magic, fire and ice do significant damage to them, and weapons are usually effective against their thick hides.</string>
+<string id="123828">Ogros</string>
 <string id="123857">The Dangers of Demons
 
 The average person is never likely to come across one of these horrific beings. Demons are some of the most dangerous and malevolent beings in all of the Jade Empire. Though some demons are not evil, they are all powerful, and rarely can they be trusted. If confronted by a malicious demon, it is important to remember that they are usually immune to magic, especially the larger demons. You can successfully combat them with weapons and simple martial styles. Strangely enough, on those rare occasions when demons and ghosts were seen to tangle the strange magics used by the ghosts seem to affect these malevolent beasts.</string>
